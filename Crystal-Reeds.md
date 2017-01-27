@@ -1,0 +1,1 @@
+Randomly generated around the world just like normal Reeds. Crafting three of the same color reeds together will return a [[Crystal Shard|Crystal]].
