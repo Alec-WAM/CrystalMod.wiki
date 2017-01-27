@@ -1,0 +1,1 @@
+Much like most Mob Grinders it will attack mobs in a 5x5 area in front of itself. It will automatically collect the items and insert them into an inventory behind itself. Also it will vacuum any XP in the area into its internal tank. Requires CU to run.
