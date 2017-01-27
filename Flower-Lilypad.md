@@ -1,0 +1,1 @@
+When placed on water it will overtime grow new lily-pads around it-self.
