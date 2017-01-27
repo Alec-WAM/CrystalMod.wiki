@@ -1,5 +1,5 @@
-[[Crystal Ore|Block_CrystalOre]]
-[[Crystal Blocks|Block_Crystal]]
+[[Crystal Ore|Crystal Ore]]
+[[Crystal Blocks|Block of Crystal]]
 [[Crystal Ingot Block|Block_CrystalIngot]]
 [[Crystal Glass|Block_CrystalGlass]]
 [[Crystal Chests|Block_CrystalChest]]
