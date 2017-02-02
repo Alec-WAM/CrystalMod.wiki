@@ -1,0 +1,1 @@
+An amazing item that is dropped when you kill the Ender Dragon. Once you obtain this item you can craft it with any chestplate and it will allow you to fly. If you have Baubles installed a new Bauble will be added that will allow you to have the flight capability without wearing a chestplate.
