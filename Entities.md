@@ -10,7 +10,7 @@
 * [[Bombomb|Bombomb]]
 
 #Minecarts
-* [[Crystal Chest|Crystal Chest]]
+* [[Crystal Chest|Crystal Chests]]
 * [[Wireless Chest|Wireless Chest]]
 * Ender Chest
 
