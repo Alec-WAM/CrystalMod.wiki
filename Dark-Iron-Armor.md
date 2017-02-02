@@ -1,0 +1,1 @@
+Just your average armor set but it is slightly more protective than basic Iron Armor. Crafted with [[Dark Iron Ingots|Ingots]].
