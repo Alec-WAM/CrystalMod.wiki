@@ -1,0 +1,1 @@
+Much like the [[Ender Buffer|Ender Buffer]] you can tune these chests to a frequency and you will be able to access the inventory from all chests with the same color code. If you [[Lock|Lock]] the chest it will create a private color coded channel that only chests that you lock can access.
