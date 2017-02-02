@@ -12,6 +12,7 @@
 
 # Tiles
 * [[Crystal Chests|Crystal Chests]]  
+* [[Wireless Chest|Wireless Chest]]
 * [[Crystal Tank|Crystal Tank]]  
 * [[Weather Forecaster|Weather Forcaster]]  
 * [[Advanced Mob Spawner|Advanced Mob Spawner]]  
