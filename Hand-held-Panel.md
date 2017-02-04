@@ -1,0 +1,1 @@
+This item allows you to access your EStorage network from the same dimension as the linked [[Wireless Panel|Network Panel]].
