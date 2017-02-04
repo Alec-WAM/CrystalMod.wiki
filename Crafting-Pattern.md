@@ -1,0 +1,1 @@
+This item allows you to store crafting recipes to autocraft in your network.
