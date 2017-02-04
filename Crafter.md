@@ -1,0 +1,1 @@
+When given a [[Crafting Pattern|Crafting Pattern]] it will craft that item. If the pattern is an external crafting pattern it will push the items to whatever inventory it is facing. Requires the network to have a [[Crafting Core|Crafting Core]] attached.
