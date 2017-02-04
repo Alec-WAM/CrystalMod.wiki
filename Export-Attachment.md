@@ -1,0 +1,1 @@
+The opposite of a [[Import Attachment|Import Attachement]]. This attachment allows you to export either items or fluids from your network into the facing tile entity.
