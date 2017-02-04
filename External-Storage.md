@@ -1,0 +1,1 @@
+If you don't want to store your items in a [[Hard Drive|Hard Drive]] you can attach this to an inventory or any tank to access the resource from your [[Network Panels|Network Panel]]. Activate the interface with an empty hand to increase or decrease the priority of the inventory in the network.
