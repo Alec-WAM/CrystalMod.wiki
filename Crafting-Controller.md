@@ -1,0 +1,1 @@
+The "Brain" of the auto crafting ability of an EStorage network. Currently does not require power but will in the future.
