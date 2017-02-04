@@ -1,0 +1,1 @@
+This interface allows the EStorage network to read items off of [[Hard Drives|Hard Drive]]. The color bar on the left of the interface allows you to quickly know how full the Hard Drive is.
