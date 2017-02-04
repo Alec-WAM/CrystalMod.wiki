@@ -4,7 +4,7 @@ Electronic Storage or EStorage is a storage system for both items and fluids. Cu
 #Items
 * [[Hard Drive|Hard Drive]]
 * [[Crafting Pattern|Crafting Pattern]] 
-* [[Wireless Panel|Wireless Panel]]
+* [[Hand-held Panel|Hand-held Panel]]
 
 #Blocks
 * [[Network Panels|Network Panel]]
