@@ -1,0 +1,1 @@
+This attachment when attached to an [[EStorage Pipe|Pipes]] it will import the allowed items into the network. It is able to be filtered with a [[Filter|Item Filter]] and can be controlled with redstone. Also works with fluids.
