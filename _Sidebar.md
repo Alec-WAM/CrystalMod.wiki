@@ -2,6 +2,6 @@
 [[Blocks|Blocks]]  
 [[Items|Items]]  
 [[Entities|Entities]]  
-[[EStorage|EStorage]]
+[[EStorage|EStorage]]  
 [[Misc.|Misc]]
 
