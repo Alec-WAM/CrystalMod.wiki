@@ -1,0 +1,1 @@
+This attachment is like a Comparator for your Storage network. When given an item to count it will output the given redstone signal strength when the item count is the same as the given limit.
