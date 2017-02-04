@@ -1,0 +1,1 @@
+This is the larger version of the [[HDD Interface|HDD Interface]]. Does the same thing but the dot on the Hard Drive is the space remaining in the Hard Drive. Red is Empty and Green is not full.
