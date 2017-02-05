@@ -11,6 +11,7 @@
 * [[Crystal Trees|Crystal Trees]]  
 
 # Tiles
+* [[Crystal Cauldron|Crystal Cauldron]]
 * [[Crystal Chests|Crystal Chests]]  
 * [[Wireless Chest|Wireless Chest]]
 * [[Crystal Tank|Crystal Tank]]  
