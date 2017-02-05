@@ -12,6 +12,7 @@
 
 # Tiles
 * [[Crystal Cauldron|Crystal Cauldron]]
+* [[Crystal Workbench|Crystal Workbench]]  
 * [[Crystal Chests|Crystal Chests]]  
 * [[Wireless Chest|Wireless Chest]]
 * [[Crystal Tank|Crystal Tank]]  
