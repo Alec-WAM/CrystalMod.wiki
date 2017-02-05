@@ -1,0 +1,1 @@
+This is both a special crafting table for [[Tool Parts|Tool Parts]] and a normal Crafting Table. One feature of this workbench is that it keeps the items in the workbench when you close the screen.
