@@ -6,6 +6,7 @@
 #Tools  
 * [[Dark Iron Armor|Dark Iron Armor]]  
 * [[Dark Iron Tools|Dark Iron Tools]]  
+* [[Crystal Tools|Crystal Tools]]
 * [[Backpacks|Backpacks]]  
 * [[Lock|Lock]]  
 * [[Teleporting Pearl|Teleporting Pearl]]  
