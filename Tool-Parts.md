@@ -1,0 +1,1 @@
+These parts are only craftable in a [[Crystal Workbench|Crystal Workbench]]. Each part comes in all of the Crystal Colors and determines the color of the [[Crystal Tool|Crystal Tools]] that you will craft with it.
