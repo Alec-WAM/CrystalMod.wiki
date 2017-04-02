@@ -1,1 +1,1 @@
-Stores CU or Crystal Units.
+Stores CU or Crystal Units with different capacities in each type of battery.
