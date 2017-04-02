@@ -1,0 +1,1 @@
+The Pure Light Lamp is a light source that is always on and is brighter than lava. It has a huge radius of light.
