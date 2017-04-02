@@ -1,0 +1,1 @@
+A sap you get from Crystal Trees that can be made into crystal shards.
