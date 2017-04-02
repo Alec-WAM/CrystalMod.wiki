@@ -1,1 +1,1 @@
-When placed in the world it will tell you if the current location can be snowed on or if it is raining. Planed to tell you the upcoming moon and when the next storm will be.
+When placed in the world it will tell you if the current location can be snowed on or if it is raining. Planned to tell you the upcoming moon and when the next storm will be.
