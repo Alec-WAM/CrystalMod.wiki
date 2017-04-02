@@ -24,6 +24,8 @@
 * [[Advanced Dispenser|Advanced Dispenser]]  
 
 # Explosives
-* [[Particle Thrower|Particle Thrower]]  
+* [[Particle Thrower|Particle Thrower]] 
+* [[Remover Explosives|Remover Explosives]]
+* [[Opposite Fuser|Opposite Fuser]] 
 # Special Blocks
 * [[Crystal Cluster|Crystal Cluster]]
