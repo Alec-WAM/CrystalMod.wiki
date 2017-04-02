@@ -1,0 +1,1 @@
+You activate this explosive by a right-click. The Particle Thrower is an explosive that teleports all blocks around it in a certain radius about 15 blocks above it, then it throws all those blocks outward in every direction. Great for pranking your friends, or making a wasteland.
