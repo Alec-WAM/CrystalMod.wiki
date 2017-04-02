@@ -22,6 +22,8 @@
 * [[Elevators|Elevators]]  
 * [[Ender Buffer|Ender Buffer]]  
 * [[Advanced Dispenser|Advanced Dispenser]]  
-  
+
+# Explosives
+* [[Particle Thrower|Particle Thrower]]  
 # Special Blocks
 * [[Crystal Cluster|Crystal Cluster]]
