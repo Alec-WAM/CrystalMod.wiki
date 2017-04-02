@@ -1,2 +1,3 @@
 Welcome to the CrystalMod wiki!
 
+The best mod for all your crystal needs!
