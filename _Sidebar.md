@@ -3,5 +3,5 @@
 [[Items|Items]]  
 [[Entities|Entities]]  
 [[EStorage|EStorage]]  
-[[Misc.|Misc]]
+[[Machines|Machines]]
 
