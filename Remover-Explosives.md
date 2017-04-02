@@ -4,4 +4,4 @@ Redstone Remover: Removes all redstone in a certain radius from the world.
 
 Water Remover: Removes all water in a certain radius from the world.  
 
-XP Remover: Removes all experience orbs and clears all players' levels from the world.
+XP Remover: Removes all experience orbs and clears all players' levels in a certain radius from the world.
