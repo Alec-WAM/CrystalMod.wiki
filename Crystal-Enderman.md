@@ -1,5 +1,5 @@
-Normal Enderman but come in all of the Crystal colors.
+Normal Enderman but comes in all of the Crystal colors.
 
-#Drops
+# Drops
 * Ender Pearls
 * [[Crystal Shards|Crystal]]
