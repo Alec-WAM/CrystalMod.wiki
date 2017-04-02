@@ -1,4 +1,4 @@
-Very similar to the classic Tesseract from Thermal Expansion.
+Very similar to the classic Tesseract from Thermal Expansion and the Transceiver from Ender IO.
 
 Each Ender Buffer has three colored rings around it. This is its channel code. To change the code just right click it with dye to change the color.
 
