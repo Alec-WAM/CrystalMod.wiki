@@ -1,0 +1,1 @@
+The Darkness Lamp is a lamp that is always on and causes darkness in a huge radius. You could use this for mob farms to ensure that mobs spawn, you can make a glass mob grinder so that you see the mobs spawning, or you can be a lover of darkness and live in the darkness.
