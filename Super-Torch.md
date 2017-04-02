@@ -3,4 +3,4 @@ Have you ever gotten tired of having to open F3 to see the light level and then 
 
 
 From Mod_Critic:
-No, no one has gotten tired of pressing F3 on their keyboard. I'm Just saying.
+No, no one has gotten tired of pressing F3 on their keyboard. I'm just saying.
