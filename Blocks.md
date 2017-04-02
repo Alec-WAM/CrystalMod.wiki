@@ -28,5 +28,10 @@
 * [[Remover Explosives|Remover Explosives]]
 * [[Dark Infection|Dark Infection]]
 * [[Opposite Fuser|Opposite Fuser]] 
+
+# Lamps
+* [[Pure Light Lamp|Pure Light Lamp]]
+* [[Darkness Lamp|Darkness Lamp]]
+
 # Special Blocks
 * [[Crystal Cluster|Crystal Cluster]]
