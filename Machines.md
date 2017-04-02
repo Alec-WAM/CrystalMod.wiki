@@ -1,6 +1,8 @@
 * [[Sap Extractor|Sap Extractor]]
 * [[Batteries|Batteries]]
 * [[Crystal Furnace|Crystal Furnace]]
+* [[Grinder|Grinder]]
 * [[Crystal Infuser|Crystal Infuser]]
 * [[Liquidizer|Liquidizer]]
 * [[Crystal Press|Crystal Press]]
+* [[Entity Hopper|Entity Hopper]]
