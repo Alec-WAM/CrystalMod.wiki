@@ -1,1 +1,1 @@
-The Crystal Press is used to make [[ingots|Ingots]] out of [[crystals|Crystal]].
+The Crystal Press is used to make [[metal plates|Metal Plates]] out of [[crystal ingots|Ingot]].
