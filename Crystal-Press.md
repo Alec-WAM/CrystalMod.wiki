@@ -1,0 +1,1 @@
+The Crystal Press is used to make [[ingots|Ingots]] out of [[crystals|Crystal]].
