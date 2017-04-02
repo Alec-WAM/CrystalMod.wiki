@@ -1,4 +1,4 @@
-Worksites are used by minions to do that certain job for you.  
+Worksites are used by [[minions|minion]] to do that certain job for you.  
 
 # Animal Farm
 Allows you to set a limit of a certain type of animal that has to be left alive after a minion harvests any extra animals that are more than the set limit. You need to place a sword in this worksite for a minion to start working there. If you have sheep in the worksite, you can also add shears to make the minion shear them.  
