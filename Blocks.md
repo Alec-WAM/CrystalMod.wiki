@@ -26,6 +26,7 @@
 # Explosives
 * [[Particle Thrower|Particle Thrower]] 
 * [[Remover Explosives|Remover Explosives]]
+* [[Dark Infection|Dark Infection]]
 * [[Opposite Fuser|Opposite Fuser]] 
 # Special Blocks
 * [[Crystal Cluster|Crystal Cluster]]
