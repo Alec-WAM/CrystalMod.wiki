@@ -1,1 +1,1 @@
-This is what you use to turn [[crystals|Crystals]] into crystal ingots.
+This is what you use to turn [[crystals|Crystal]] into crystal ingots.
