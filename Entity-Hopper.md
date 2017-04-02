@@ -1,0 +1,1 @@
+The Entity Hopper allows entities to drop through it. You can shift-right click on it with a [[wrench|Wrench]] to change the type of entity it lets drop through.
