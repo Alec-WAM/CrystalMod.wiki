@@ -1,1 +1,1 @@
-Just a storage of [[Crystal Ingots|Crystal Ingots]]. Can be used as a beacon base block.
+Just a storage of [[Crystal Ingots|Ingots]]. Can be used as a beacon base block.
