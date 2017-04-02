@@ -1,1 +1,1 @@
-You place this next to a tree with power running into it, and over time it collects [[Crystal Sap|Crystal Sap]] which you can make into crystal shards which you can then make into crystals.
+You place this next to a [[Crystal Tree|Crystal Tree]] with power running into it, and over time it collects [[Crystal Sap|Crystal Sap]] which you can make into crystal shards which you can then make into crystals.
