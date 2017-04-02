@@ -1,4 +1,4 @@
-Allows you to hold liquids and can be picked up with a pick-axe.
+Allows you to hold liquids and can be picked up with a pickaxe.
 
 Tier Capacity
 * Blue: 8000mb
