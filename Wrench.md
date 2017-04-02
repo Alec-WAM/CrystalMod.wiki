@@ -1,0 +1,1 @@
+Just like any wrench from a mod it lets you rotate rotatable blocks and fiddle with certain options of a block. It is made with [[Dark Iron Ingots|Dark Iron Tools]].
