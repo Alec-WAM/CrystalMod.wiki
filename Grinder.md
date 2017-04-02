@@ -1,0 +1,1 @@
+A Grinder is used like any other grinder in a mod; it turns cobblestone into gravel, and gravel into sand and flint.
