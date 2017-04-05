@@ -27,7 +27,7 @@
 * [[Particle Thrower|Particle Thrower]] 
 * [[Remover Explosives|Remover Explosives]]
 * [[Dark Infection|Dark Infection]]
-* [[Opposite Fuser|Opposite Fuser]] 
+* [[Opposite Fusor|Opposite Fusor]] 
 
 # Lamps
 * [[Pure Light Lamp|Pure Light Lamp]]
