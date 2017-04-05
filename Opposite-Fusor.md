@@ -1,0 +1,1 @@
+The Opposite Fusor fuses the two completely opposite things in the CrystalMod together to create an enormous explosion as if a fusion reactor blew up. You have about 30 seconds to get away before it disintegrates you.
