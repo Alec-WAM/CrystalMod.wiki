@@ -1,15 +1,15 @@
-#Mobs
+# Mobs
 * [[Crystal Zombie Pigman|Crystal Zombie Pigman]]
 * [[Crystal Enderman|Crystal Enderman]]
 
-#Animals
+# Animals
 * [[Crystal Cow|Crystal Cow]]
 
-#Companions
+# Companions
 * [[Minions|Minions]]
 * [[Bombomb|Bombomb]]
 
-#Minecarts
+# Minecarts
 * [[Crystal Chest|Crystal Chests]]
 * [[Wireless Chest|Wireless Chest]]
 * Ender Chest
