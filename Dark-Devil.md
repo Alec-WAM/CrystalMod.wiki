@@ -2,5 +2,5 @@ The Dark Devil mainly spawns in the Nether, but can uncommonly spawn in the Over
 
 # Drops
 * [[Dark Crystal Shards|Crystal]]
-* [[Dark Crystal Sword|Crystal Tools]]
-* [[15 Darkarangs|Darkarang]]
+* [[Dark Crystal Sword(if killed by player)|Crystal Tools]]
+* [[15 Darkarangs(if killed by player)|Darkarang]]
