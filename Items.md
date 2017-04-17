@@ -1,9 +1,9 @@
-#Normal Items
+# Normal Items
 * [[Crystal|Crystal]]  
 * [[Ingots|Ingots]]  
 * [[Metal Plates|Metal Plates]]   
   
-#Tools  
+# Tools  
 * [[Dark Iron Armor|Dark Iron Armor]]  
 * [[Dark Iron Tools|Dark Iron Tools]]  
 * [[Crystal Tools|Crystal Tools]]
@@ -12,7 +12,8 @@
 * [[Lock|Lock]]  
 * [[Teleporting Pearl|Teleporting Pearl]]  
 * [[Super Torch|Super Torch]]  
+* [[Darkarang|Darkarang]]
 
-#Special Items  
+# Special Items  
 * [[Dragon Wings|Dragon Wings]]  
 * [[Mob Essence|Mob Essence]]  
