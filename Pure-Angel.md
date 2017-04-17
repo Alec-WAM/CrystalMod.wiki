@@ -1,0 +1,6 @@
+The Pure Angel mainly spawns in the Overworld, but can uncommonly spawn in the Nether. The angel has the ability to give mining fatigue and set the opponent on fire, as well as teleport around. The angel is neutral(you fight it, it fights you), but if you kill any mobs around it that aren't the [[devil|Dark Devil]] or a wither-related mob, it will attack you. However, the angel will always attack the devil.
+
+# Drops
+* [[Pure Crystal Shards|Crystal]]
+* [[Pure Crystal Sword(if killed by player)|Crystal Tools]]
+* [[16 Curved Daggers(if killed by player)|Curved Dagger]]
