@@ -1,0 +1,1 @@
+Item thrown by [[Dark Devil|Dark Devil]] at opponents. Can be used by a player. 
