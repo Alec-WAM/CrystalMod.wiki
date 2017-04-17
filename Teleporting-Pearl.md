@@ -1,1 +1,1 @@
-Allows you to save one location in any dimension and teleport to that location from any dimension. 
+Allows you to save one location in any dimension and teleport to that location from any dimension by right-clicking. 
