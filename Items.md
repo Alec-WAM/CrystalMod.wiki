@@ -13,6 +13,7 @@
 * [[Teleporting Pearl|Teleporting Pearl]]  
 * [[Super Torch|Super Torch]]  
 * [[Darkarang|Darkarang]]
+* [[Curved Dagger|Curved Dagger]]
 
 # Special Items  
 * [[Dragon Wings|Dragon Wings]]  
