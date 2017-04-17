@@ -1,8 +1,8 @@
 Backpacks can be equipped by pressing the Crystal Inventory Key (Default C). Once the backpack is on just press the Backpack Key (Default G) to open the backpack on your back.
-#Normal Backpacks
+# Normal Backpacks
 Holds your items for you if you ever need more storage space.
 Each tier of the backpack increases its storage space and the amount of upgrades you are allowed to add to the backpack as well.
-#Upgrades
+# Upgrades
 * Hopper: Adds the ability for the backpack to pick up items in the wold and place them inside the backpack instead of your inventory.
 * Ender: Just adds a Ender Chest Tab to your backpack screen that allows you to access your personal Ender Chest.
 * Restocking: Attempts to refill any items in your hot bar with items inside the backpack on your back.
@@ -12,5 +12,5 @@ Each tier of the backpack increases its storage space and the amount of upgrades
 * Despawn: The backpack will ignore the default 5 minute item despawn time.
 * Death: Allows you to keep your backpack on death. (If you have the option enabled in the config the upgrade will be consumed on death)
 
-#Crafting Backpack
+# Crafting Backpack
 Just a portable Crafting Table that keeps its inventory when closed.
