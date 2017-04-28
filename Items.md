@@ -7,6 +7,7 @@
 * [[Dark Iron Armor|Dark Iron Armor]]  
 * [[Dark Iron Tools|Dark Iron Tools]]  
 * [[Crystal Tools|Crystal Tools]]
+* [[Crystal Armor|Crystal Armor]]
 * [[Tool Parts|Tool Parts]]  
 * [[Backpacks|Backpacks]]  
 * [[Lock|Lock]]  
