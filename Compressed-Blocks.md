@@ -1,5 +1,5 @@
 Compressed versions of certain items used for storage and/or decoration purposes.
-# Blazerod Block
+# Blaze Rod Block
 Can be used as fuel.
 # Charcoal Block
 Can be used as fuel.
