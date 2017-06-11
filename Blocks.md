@@ -39,3 +39,4 @@
 
 # Special Blocks
 * [[Crystal Cluster|Crystal Cluster]]
+* [[Enhancement Table|Enhancement Table]]
