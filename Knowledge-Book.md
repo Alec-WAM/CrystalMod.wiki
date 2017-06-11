@@ -6,4 +6,4 @@ This knowledge book gives you the knowledge of how to jump higher.
 # Water-Walking
 This knowledge book gives you the knowledge of how to [[walk on water|Crystal Armor]].
 # Dragon Wings
-This knowledge book gives you the knowledge of how to fly with the [[EnderDragon's wings|Dragon Wings]].
+This knowledge book gives you the knowledge of how to fly with the [[Ender Dragon's wings|Dragon Wings]].
