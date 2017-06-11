@@ -1,1 +1,1 @@
-Thrown or shot from a bow at an enemy by a [[Pure Angel|Pure Angel]]. Can also be thrown or shot by a player. This weapon gets its name from the ominous corkscrew-like curve of its blade.
+Thrown at an enemy by a [[Pure Angel|Pure Angel]]. Can also be thrown by a player. This weapon gets its name from the ominous corkscrew-like curve of its blade.
