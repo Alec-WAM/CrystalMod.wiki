@@ -1,0 +1,1 @@
+The enhancement table is a table that you use to enhance your armor with abilities that are like enchantments. You learn the enhancements by finding [[Knowledge Books|Knowledge Book]] around your world.
