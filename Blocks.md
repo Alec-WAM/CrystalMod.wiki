@@ -1,8 +1,11 @@
 # Normal Blocks
 * [[Crystal Ore|Crystal Ore]]  
 * [[Crystal Blocks|Block of Crystal]]  
-* [[Crystal Ingot Block|Crystal Ingot Block]]  
-* [[Crystal Glass|Crystal Glass]]  
+* [[Crystal Ingot Block|Crystal Ingot Block]] 
+* [[Crystal Glass|Crystal Glass]] 
+* [[Painted Glass|Painted Glass]]
+* [[Compressed Blocks|Compressed Blocks]]
+ 
 
 # Plants
 * [[Crystal Reeds|Crystal Reeds]]  
