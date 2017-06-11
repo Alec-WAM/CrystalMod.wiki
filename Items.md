@@ -19,3 +19,4 @@
 # Special Items  
 * [[Dragon Wings|Dragon Wings]]  
 * [[Mob Essence|Mob Essence]]  
+* [[Knowledge Book|Knowledge Book]]
