@@ -2,6 +2,7 @@
 [[Blocks|Blocks]]  
 [[Items|Items]]  
 [[Entities|Entities]]  
-[[EStorage|EStorage]]  
+[[EStorage|EStorage]] 
+[[Structures|Structures]] 
 [[Machines|Machines]]
 
