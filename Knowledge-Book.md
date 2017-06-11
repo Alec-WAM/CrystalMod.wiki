@@ -1,0 +1,9 @@
+The knowledge book is a type of book that gives you the knowledge of the Crystal Ancients(coming soon) which lets you know how to enhance your armor with an [[enhancement table|Enhancement Table]] when you right-click it.
+# Invisible
+This knowledge book gives you the knowledge of how to make your armor invisible(not the player itself).
+# Jumping
+This knowledge book gives you the knowledge of how to jump higher.
+# Water-Walking
+This knowledge book gives you the knowledge of how to walk on water.
+# Dragon Wings
+This knowledge book gives you the knowledge of how to fly with the EnderDragon's wings.
