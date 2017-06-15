@@ -40,3 +40,5 @@
 # Special Blocks
 * [[Crystal Cluster|Crystal Cluster]]
 * [[Enhancement Table|Enhancement Table]]
+* [[Redstone Reactor|Redstone Reactor]]
+* [[Redstone Core|Redstone Core]]
