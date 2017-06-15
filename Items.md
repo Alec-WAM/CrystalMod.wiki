@@ -21,5 +21,5 @@
 * [[Mob Essence|Mob Essence]]  
 * [[Knowledge Book|Knowledge Book]]
 * [[Crystal Congealed Redstone|Crystal Congealed Redstone]]
-* [[Core Upgrades|Core Upgrades]]
+* [[Redstone Core Upgrades|Redstone Core Upgrades]]
 * [[Finity and Infinity Engine Cores|The Engine Cores]]
