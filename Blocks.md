@@ -43,5 +43,4 @@
 * [[Redstone Reactor|Redstone Reactor]]
 * [[Redstone Core|Redstone Core]]
 * [[Crystal Congealed Redstone Bricks|C.C.R Bricks]]
-* [[The Finity and Infinity Engines|The Engines]]
 * [[Crystal Heated Sponge|Crystal Heated Sponge]]
