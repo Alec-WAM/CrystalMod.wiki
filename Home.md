@@ -1,4 +1,4 @@
 Welcome to the CrystalMod wiki!
 
-The best mod for all your crystal needs!  
+The craziest multipurpose mod out there based around magical crystals! 
     
