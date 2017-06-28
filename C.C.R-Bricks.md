@@ -1,0 +1,1 @@
+Decorational bricks that are made with [[Crystal Congealed Redstone|Crystal Congealed Redstone]].
