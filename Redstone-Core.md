@@ -1,0 +1,1 @@
+The core of a [[Redstone Reactor|Redstone Reactor]] that is redstone-radioactive. If you hold onto it for too long, you'll get redstone-radiation poisoning which will kill you soon after, and you can't cure it.
