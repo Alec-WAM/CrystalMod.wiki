@@ -1,1 +1,1 @@
-The Crystal Heated Sponge is a sponge that is heated by the red hot powers of the red crystals. It dries itself instantly after absorbing the water around it. However, you shouldn't step on it, because since it is hot enough to vaporize water, it is hot enough to burn your feet.
+The Crystal Heated Sponge is a sponge that is heated by the red hot powers of the [[red crystals|Crystals]]. It dries itself instantly after absorbing the water around it. However, you shouldn't step on it, because since it is hot enough to vaporize water, it is hot enough to burn your feet.
