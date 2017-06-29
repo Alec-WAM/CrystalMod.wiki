@@ -1,1 +1,1 @@
-Crafted with a [[Redstone Core|Redstone Core]], it is a very powerful reactor that uses [[Crystal Congealed Redstone|Crystal Congealed Redstone]] to output tons of Redstone Flux. It has three core upgrades; Core Upgrade 1, Core Upgrade 2 and Core Upgrade 3. All upgrades add another (the number that it is) RF/t to the output of the reactor.
+Crafted with a [[Redstone Core|Redstone Core]], it is a very powerful reactor that uses [[Crystal Congealed Redstone|Crystal Congealed Redstone]] to output tons of Redstone Flux. It has three [[core upgrades|Redstone Core Upgrades]].
