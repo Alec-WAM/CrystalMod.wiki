@@ -5,6 +5,7 @@
 * [[Crystal Glass|Crystal Glass]] 
 * [[Painted Glass|Painted Glass]]
 * [[Compressed Blocks|Compressed Blocks]]
+* [[Tiles|Tiles]]
  
 
 # Plants
