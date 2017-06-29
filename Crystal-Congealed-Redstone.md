@@ -1,1 +1,1 @@
-The main item that makes a [[Redstone Reactor|Redstone Reactor]] run. It also can be crafted into [[Crystal Congealed Redstone Bricks|C.C.R Bricks]].
+The main item that fuels a [[Redstone Reactor|Redstone Reactor]]. It also can be crafted into [[Crystal Congealed Redstone Bricks|C.C.R Bricks]].
