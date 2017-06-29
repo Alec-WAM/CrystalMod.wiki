@@ -1,1 +1,1 @@
-The cores that are crafted into the Finity and Infinity Engines
+The cores that are crafted into the Finity and Infinity Engines.
