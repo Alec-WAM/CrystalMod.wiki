@@ -6,6 +6,7 @@
 * [[Painted Glass|Painted Glass]]
 * [[Compressed Blocks|Compressed Blocks]]
 * [[Tiles|Tiles]]
+* [[Cases|Cases]]
  
 
 # Plants
